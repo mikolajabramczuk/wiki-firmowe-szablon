@@ -26,4 +26,4 @@ Nazwy podfolderów w `wiki/` możesz dowolnie zmieniać i dodawać nowe. Stałe 
 3. Napisz: „Przeczytaj AGENTS.md, zadaj mi pytania o moją firmę i uzupełnij ten plik”.
 4. Wrzucaj do rozmowy materiały o firmie i proś, żeby zamienił je na notatki w `wiki/`.
 
-Pełny poradnik krok po kroku jest pod lekcją „Co umieścić w Second Brain?” w kursie.
+Pełny poradnik krok po kroku: [Instrukcja: wiki firmowe (Google Docs)](https://docs.google.com/document/d/1tFXfuwp0aeggZVAp99iLq2uXT0k2ywkztvZYs_btVgs/edit?usp=sharing)
